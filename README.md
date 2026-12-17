@@ -1,4 +1,4 @@
-## Hey, I'm Thejus
+## Hey, I'm Thejus 🙋
 
 Hey there! I'm a developer in progress, interested in AI and software development.
 
